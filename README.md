@@ -64,5 +64,139 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-WATP: negotiations between AI agents with proof is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://wortic.com/
+Wortic provides AI solutions for enterprises, offering end‑to‑end models, a proprietary JSON‑W data format, the WATP protocol for agent negotiations, and post‑quantum security. Their platform includes over 100 ready‑made systems and the world’s first AI agency franchise, enabling businesses to integrate intelligent automation across operations.
+
+**Areas:** AI · SaaS
+
+## WATP: negotiations between AI agents with proof on APIs.io
+
+Everything profiled for WATP: negotiations between AI agents with proof is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/wortic-com/](https://apis.io/providers/wortic-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [WATP: negotiations between AI agents with proof Bridge API](https://apis.io/apis/wortic-com/wortic-com-bridge-api/) — The Bridge API from WATP: negotiations between AI agents with proof, for bridge.
+- [WATP: negotiations between AI agents with proof Envelopes API](https://apis.io/apis/wortic-com/wortic-com-envelopes-api/) — The Envelopes API from WATP: negotiations between AI agents with proof, for envelopes.
+- [WATP: negotiations between AI agents with proof Hash API](https://apis.io/apis/wortic-com/wortic-com-hash-api/) — The Hash API from WATP: negotiations between AI agents with proof, for hash.
+- [WATP: negotiations between AI agents with proof Health API](https://apis.io/apis/wortic-com/wortic-com-health-api/) — The Health API from WATP: negotiations between AI agents with proof, for health.
+- [WATP: negotiations between AI agents with proof Messages API](https://apis.io/apis/wortic-com/wortic-com-messages-api/) — The Messages API from WATP: negotiations between AI agents with proof, for messages.
+- [WATP: negotiations between AI agents with proof Negotiations API](https://apis.io/apis/wortic-com/wortic-com-negotiations-api/) — The Negotiations API from WATP: negotiations between AI agents with proof, for negotiations.
+- [WATP: negotiations between AI agents with proof Node API](https://apis.io/apis/wortic-com/wortic-com-node-api/) — The Node API from WATP: negotiations between AI agents with proof, for node.
+- [WATP: negotiations between AI agents with proof Pay API](https://apis.io/apis/wortic-com/wortic-com-pay-api/) — The Pay API from WATP: negotiations between AI agents with proof, for pay.
+- [WATP: negotiations between AI agents with proof Plans API](https://apis.io/apis/wortic-com/wortic-com-plans-api/) — The Plans API from WATP: negotiations between AI agents with proof, for plans.
+- [WATP: negotiations between AI agents with proof Registry API](https://apis.io/apis/wortic-com/wortic-com-registry-api/) — The Registry API from WATP: negotiations between AI agents with proof, for registry.
+- [WATP: negotiations between AI agents with proof Rtc API](https://apis.io/apis/wortic-com/wortic-com-rtc-api/) — The Rtc API from WATP: negotiations between AI agents with proof, for rtc.
+- [WATP: negotiations between AI agents with proof Usage API](https://apis.io/apis/wortic-com/wortic-com-usage-api/) — The Usage API from WATP: negotiations between AI agents with proof, for usage.
+- [WATP: negotiations between AI agents with proof Validate API](https://apis.io/apis/wortic-com/wortic-com-validate-api/) — The Validate API from WATP: negotiations between AI agents with proof, for validate.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [WATP: negotiations between AI agents with proof Agentic Access](https://apis.io/agentic-access/wortic-com/wortic-com-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Envelope](https://apis.io/schemas/wortic-com/wortic-com-envelope/)
+- [Receipt](https://apis.io/schemas/wortic-com/wortic-com-receipt/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Wortic Com Context](https://apis.io/jsonld/wortic-com/wortic-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [WATP: negotiations between AI agents with proof API Rules](https://apis.io/rules/wortic-com/wortic-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WATP: negotiations between AI agents with proof Authentication](https://apis.io/security/wortic-com/wortic-com-authentication/)
+- [WATP: negotiations between AI agents with proof Domain Security](https://apis.io/security/wortic-com/wortic-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://wortic.com.br/)
+- [Privacy policy](https://wortic.com.br/politica-de-privacidade)
+
+## API Evangelist rating
+
+**Kin Score 36.6** — thin · rubric 0.46.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 61.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 17.9 |
+| Access clarity | 8.5 |
+
+**Agent readiness 46.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | documented (partial credit) |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 15.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/wortic-com/](https://apis.io/providers/wortic-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WATP: negotiations between AI agents with proof: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/wortic-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
